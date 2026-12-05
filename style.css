@@ -1,0 +1,93 @@
+body {
+    background-color : tomato;
+    font-size: 16px;
+}
+
+/* Header */
+
+#header {
+    background-color: gray;
+    text-align: center;
+}
+
+#header h1 {
+    color: white;
+    font-size: 30px;
+}
+
+#header p {
+    color: white;
+}
+
+/* Tables */
+
+table {
+    background-color: white;
+    
+}
+
+/* Headings */
+
+h2 {
+    color: #000000;
+    font-size: 24px;
+}
+
+h3 {
+    color: blue;
+}
+
+p {
+    color: black;
+}
+
+/* Links */
+
+a {
+    background-color: rgb(0, 204, 255);
+    color: white;
+  
+}
+
+/* My Skills */
+
+.skill {
+    background-color:white;
+    width: 18%;
+    height: 100px;
+    float: left;
+   
+}
+
+/* Clear */
+
+.clear {
+    clear: both;
+}
+
+/* Footer */
+
+#footer {
+    background-color: gray;
+    text-align: center;
+}
+
+#footer p {
+    color: white;
+}
+#about img {
+
+    width: 150px;
+
+    height: 150px;
+
+#about img {
+
+    width: 150px;
+
+    height: 150px;
+
+
+}
+
+}
